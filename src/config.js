@@ -10,6 +10,11 @@ export const SITE_CONFIG = {
   // اسمها الذي سيظهر في رسالة التهنئة
   partnerName: env.VITE_PARTNER_NAME || 'حبيبتي',
 
+  // موعد فتح الموقع (أول ثانية في السنة الجديدة بتوقيت مصر +02:00)
+  unlockAtISO: env.VITE_UNLOCK_AT || '2027-01-01T00:00:00+02:00',
+  countdownTitle: 'فاضل لحظات على السنة الجديدة',
+  countdownSubtitle: 'المفاجأة هتفتح مع أول ثانية في 2027 🎄',
+
   // رمز الدخول (8 أرقام: يوم شهر سنة DDMMYYYY)
   pin: env.VITE_PIN || '01102026',
   lockTitle: 'اكتب الرمز',
