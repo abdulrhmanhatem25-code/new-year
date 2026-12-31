@@ -78,10 +78,10 @@ export default function CounterSection({
 
   const gradColors =
     variant === 'engagement'
-      ? ['rgba(248,214,202,0.55)', 'rgba(224,168,154,0.14)', 'rgba(246,225,196,0.46)']
+      ? ['rgba(122,216,154,0.58)', 'rgba(64,148,96,0.16)', 'rgba(246,226,178,0.5)']
       : variant === 'timeless'
         ? ['rgba(255,248,230,0.62)', 'rgba(218,196,154,0.15)', 'rgba(255,244,218,0.5)']
-        : ['rgba(246,231,203,0.48)', 'rgba(216,181,120,0.12)', 'rgba(246,231,203,0.42)']
+        : ['rgba(246,162,172,0.55)', 'rgba(186,42,58,0.18)', 'rgba(246,226,178,0.5)']
 
   return (
     <section

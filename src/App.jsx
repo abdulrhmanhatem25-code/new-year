@@ -1,12 +1,15 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { SITE_CONFIG } from './config'
 import GalaxyBackground from './components/GalaxyBackground'
+import SnowCanvas from './components/SnowCanvas'
+import ChristmasLights from './components/ChristmasLights'
 import AudioToggle from './components/AudioToggle'
 import LockScreen from './components/LockScreen'
 import FireworksCanvas from './components/FireworksCanvas'
 import HeroSection from './components/HeroSection'
 import CounterSection from './components/CounterSection'
 import LetterSection from './components/LetterSection'
+import MemoriesSection from './components/MemoriesSection'
 import ConstellationSection from './components/ConstellationSection'
 import MusicPlayerSection from './components/MusicPlayerSection'
 
@@ -14,6 +17,7 @@ export default function App() {
   const [unlocked, setUnlocked] = useState(false)
   const [muted, setMuted] = useState(false)
   const [songPlaying, setSongPlaying] = useState(false)
+  const [videoPlaying, setVideoPlaying] = useState(false)
   const [hasAmbient, setHasAmbient] = useState(true)
   const ambientRef = useRef(null)
 
@@ -26,6 +30,10 @@ export default function App() {
     setSongPlaying(playing)
   }, [])
 
+  const handleVideoPlayState = useCallback((playing) => {
+    setVideoPlaying(playing)
+  }, [])
+
   // Manage optional ambient background music (/ambient.mp3)
   useEffect(() => {
     const audio = ambientRef.current
@@ -34,18 +42,20 @@ export default function App() {
     audio.volume = 0.28
     audio.muted = muted
 
-    if (unlocked && !muted && !songPlaying) {
+    if (unlocked && !muted && !songPlaying && !videoPlaying) {
       audio.play().catch(() => {
         // Ignore autoplay restrictions until next user interaction
       })
     } else {
       audio.pause()
     }
-  }, [unlocked, muted, songPlaying, hasAmbient])
+  }, [unlocked, muted, songPlaying, videoPlaying, hasAmbient])
 
   return (
     <>
       <GalaxyBackground />
+      <SnowCanvas />
+      <ChristmasLights />
 
       <audio
         ref={ambientRef}
@@ -108,6 +118,13 @@ export default function App() {
               title={SITE_CONFIG.letterTitle}
               paragraphs={SITE_CONFIG.letterParagraphs}
               signature={SITE_CONFIG.letterSignature}
+            />
+
+            <MemoriesSection
+              title={SITE_CONFIG.memoriesTitle}
+              subtitle={SITE_CONFIG.memoriesSubtitle}
+              items={SITE_CONFIG.memories}
+              onVideoPlayStateChange={handleVideoPlayState}
             />
 
             <ConstellationSection

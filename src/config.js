@@ -50,6 +50,30 @@ export const SITE_CONFIG = {
   ],
   letterSignature: 'بحبك دايماً وأبداً ✨',
 
+  // قسم الذكريات (صور وفيديوهات)
+  memoriesTitle: 'ذكرياتنا',
+  memoriesSubtitle: 'كل لحظة حلوة عشناها سوا',
+  memories: [
+    { id: 'p1', type: 'image', src: '/memories/photo-01.jpeg' },
+    { id: 'v1', type: 'video', src: '/memories/video-01.mp4' },
+    { id: 'p2', type: 'image', src: '/memories/photo-02.jpeg' },
+    { id: 'p3', type: 'image', src: '/memories/photo-03.jpeg' },
+    { id: 'v2', type: 'video', src: '/memories/video-02.mp4' },
+    { id: 'p4', type: 'image', src: '/memories/photo-04.jpeg' },
+    { id: 'v3', type: 'video', src: '/memories/video-03.mp4' },
+    { id: 'p5', type: 'image', src: '/memories/photo-05.jpeg' },
+    { id: 'p6', type: 'image', src: '/memories/photo-06.jpeg' },
+    { id: 'v4', type: 'video', src: '/memories/video-04.mp4' },
+    { id: 'p7', type: 'image', src: '/memories/photo-07.jpeg' },
+    { id: 'v5', type: 'video', src: '/memories/video-05.mp4' },
+    { id: 'p8', type: 'image', src: '/memories/photo-08.jpeg' },
+    { id: 'p9', type: 'image', src: '/memories/photo-09.jpeg' },
+    { id: 'v6', type: 'video', src: '/memories/video-06.mp4' },
+    { id: 'p10', type: 'image', src: '/memories/photo-10.jpeg' },
+    { id: 'v7', type: 'video', src: '/memories/video-07.mp4' },
+    { id: 'p11', type: 'image', src: '/memories/photo-11.jpeg' },
+  ],
+
   // قسم كوكبة النجوم التفاعلية (شكل قلب)
   constellationTitle: 'تدرين؟',
   constellationSubtitle: 'المسي النجمة اللي تلمع',

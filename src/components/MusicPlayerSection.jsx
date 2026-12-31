@@ -245,7 +245,7 @@ export default function MusicPlayerSection({
       </button>
 
       <p className="song-caption">{song.caption}</p>
-      <p className="footer-sparkle">صُنعت بحب لكِ وحدكِ ✦</p>
+      <p className="footer-sparkle">صُنعت بحب لكِ وحدكِ 🎄✨</p>
     </section>
   )
 }

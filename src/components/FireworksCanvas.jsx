@@ -46,11 +46,25 @@ export default function FireworksCanvas({ active = true }) {
     }
 
     const burst = (x, y, scale = 1) => {
-      const count = Math.floor((68 + Math.random() * 26) * scale)
+      const palette = [
+        [246, 224, 174], // champagne gold
+        [255, 250, 238], // snow white
+        [238, 86, 102],  // festive ruby red
+        [114, 212, 148], // emerald glint
+      ]
+      const count = Math.floor((72 + Math.random() * 26) * scale)
       for (let i = 0; i < count; i++) {
         const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.14
         const speed = (1.6 + Math.random() * 3.6) * scale
-        const isWarmGold = Math.random() > 0.35
+        const roll = Math.random()
+        const color =
+          roll < 0.48
+            ? palette[0]
+            : roll < 0.72
+              ? palette[1]
+              : roll < 0.9
+                ? palette[2]
+                : palette[3]
         particles.push({
           x,
           y,
@@ -59,7 +73,7 @@ export default function FireworksCanvas({ active = true }) {
           life: 1,
           decay: 0.0085 + Math.random() * 0.0075,
           size: Math.random() * 1.9 + 0.7,
-          color: isWarmGold ? [246, 224, 174] : [255, 250, 238],
+          color,
           trail: [],
         })
       }

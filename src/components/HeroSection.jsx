@@ -6,6 +6,18 @@ export default function HeroSection({ dateLabel, greetingPrefix, partnerName }) 
   return (
     <section id="hero" className="story-section hero-section">
       <div className="hero-content">
+        <div className="hero-christmas-badge" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+            <path
+              d="M12 2L14.3 8.2L20.8 8.6L15.8 12.7L17.4 19.2L12 15.6L6.6 19.2L8.2 12.7L3.2 8.6L9.7 8.2L12 2Z"
+              fill="#f6dc9c"
+              stroke="#c99742"
+              strokeWidth="0.9"
+            />
+          </svg>
+          <span>Merry Christmas &amp; Happy New Year</span>
+          <span className="hero-badge-dot">🎄</span>
+        </div>
         <h1 className="hero-date">{dateLabel}</h1>
         <p className="hero-greeting">
           {greetingPrefix} {partnerName}

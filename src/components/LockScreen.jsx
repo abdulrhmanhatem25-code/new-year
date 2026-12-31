@@ -65,8 +65,17 @@ export default function LockScreen({ pin, title, subtitle, wrongHint, onUnlock }
   return (
     <div className={`lock-screen ${unlocking ? 'is-unlocking' : ''}`}>
       <div className="lock-header">
+        <div className="lock-ornament" aria-hidden="true">
+          <svg width="44" height="32" viewBox="0 0 44 32" fill="none">
+            <path d="M22 14 C15 6, 4 6, 4 14 C4 22, 16 20, 22 14 Z" fill="#b82436" stroke="#f3d69c" strokeWidth="1.2" />
+            <path d="M22 14 C29 6, 40 6, 40 14 C40 22, 28 20, 22 14 Z" fill="#9c1c2c" stroke="#f3d69c" strokeWidth="1.2" />
+            <path d="M19 16 L13 29 L19 26 L22 18 Z" fill="#8d1726" />
+            <path d="M25 16 L31 29 L25 26 L22 18 Z" fill="#a82032" />
+            <circle cx="22" cy="14" r="4" fill="#f6dc9c" stroke="#7d1422" strokeWidth="1.1" />
+          </svg>
+        </div>
         <h1 className="section-title">{title}</h1>
-        <p className="section-subtitle">{subtitle}</p>
+        <p className="section-subtitle">{subtitle} 🎄</p>
       </div>
 
       <div className={`pin-slots ${error ? 'shake' : ''}`} aria-live="polite" aria-label="رمز الدخول">
