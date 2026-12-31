@@ -70,7 +70,7 @@ export const SITE_CONFIG = {
   // قسم الأغنية والقمر الدوار
   songTitleSection: env.VITE_SONG_SECTION_TITLE || 'أغنية لكِ',
   song: {
-    title: env.VITE_SONG_TITLE || 'قد السما وقد النجوم',
+    title: env.VITE_SONG_TITLE || 'كل القصائد',
     caption: env.VITE_SONG_CAPTION || 'شغّليها والقمر يدور لكِ',
     src: env.VITE_SONG_SRC || '/song.m4a',
     ambientSrc: env.VITE_AMBIENT_SRC || undefined,
